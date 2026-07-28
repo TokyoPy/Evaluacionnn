@@ -1,0 +1,79 @@
+* {
+
+    margin: 0;
+    padding: 0;
+
+}
+
+body {
+
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.titulo-programa{
+
+    color: white;
+    
+
+}
+
+.Contenedor-contraseña{
+
+
+    margin: auto;
+    margin-top: 100px;
+    width: 1200px;
+    height: 600px;
+
+    background-color: rgb(41, 41, 41);
+
+}
+
+
+.Contenedor-contraseña img {
+
+align-items: center;
+width: 25px;
+height: 30px;
+
+
+
+}
+
+.titulo-contraseña{
+
+    margin-top: 8px;
+    margin-left: 20px;
+    font-size: 20px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    height: 900;
+    color: rgb(94, 255, 0);
+
+}
+
+
+
+.contenedor-titulo-contenedor-contraseña {
+
+
+    display: flex;
+    margin-top: 20px;
+    margin-left: 20px;
+
+
+}
+
+.Titulo-digitar-contraseña {
+    
+
+
+    font-size: 40px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    height: 900;
+    color: rgb(94, 255, 0);
+    margin: auto;
+
+}
